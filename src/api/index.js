@@ -3,6 +3,18 @@ import req from '../utils/req'
 export function login(username, password) {
   return req.post('/auth/login?loginName='+username+'&password='+password);
 }
+
+export function register(data) {
+  return req.post('/auth/register', data);
+}
+
+export function getUserInfo() {
+  return req.get('/user/getCurrentUserInfo');
+}
+
+export function updateUserInfo(data) {
+  return req.post('/user/updateUserInfo', data);
+}
 // export function logout() {
 //   return req.post('/auth/auth/logout')
 // }
